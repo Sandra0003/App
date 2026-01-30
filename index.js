@@ -11,5 +11,6 @@ console.log("opo")
 let ex= 90
 
 let sum = (num1,num2) => num1+num2
-module.exports.sum = sum;
-module.exports.ex = ex;
+// module.exports.sum = sum;
+// module.exports.ex = ex;
+module.exports = {sum:sum, ex:ex}
